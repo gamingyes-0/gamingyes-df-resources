@@ -1,0 +1,8 @@
+ {
+   "custom.camera_swap": {
+    "sounds": ["custom/camera_swap"]
+  },
+  "custom.camera_flip": {
+    "sounds": ["custom/camera_flip"]
+  }
+}
